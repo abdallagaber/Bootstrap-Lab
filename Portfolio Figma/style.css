@@ -1,0 +1,137 @@
+* {
+  font-family: "IBM Plex Mono", monospace;
+  color: #9c9c9c;
+}
+.background-navbar {
+  background-color: #1b1b1b;
+}
+.navbar-nav .nav-link {
+  color: #9c9c9c;
+  font-weight: 500;
+}
+.navbar-nav .nav-link:hover {
+  color: #fff;
+}
+.bg-black {
+  background-color: #080808;
+}
+.Hero {
+  flex: 1;
+  background-color: #080808;
+}
+.hero-btn {
+  background-color: #6b9f00;
+  color: #1b1b1b;
+}
+.hero-btn:hover {
+  background-color: #5a8500;
+  color: #1b1b1b;
+}
+.hero-image {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 50%;
+}
+.worked-with img {
+  height: 80px;
+}
+.orange-bg {
+  background-color: #fff6e9;
+}
+.orange-text {
+  color: #ffa217;
+}
+.orange-button {
+  background-color: #ffa217;
+  color: #fff;
+}
+.orange-button:hover {
+  background-color: #e59400;
+  color: #fff;
+}
+.blue-bg {
+  background-color: #d0e6ff;
+}
+.blue-text {
+  color: #000aff;
+}
+.blue-button {
+  background-color: #000aff;
+  color: #fff;
+}
+.blue-button:hover {
+  background-color: #0000e0;
+  color: #fff;
+}
+.green-bg {
+  background-color: #e0fff8;
+}
+.green-text {
+  color: #2ab090;
+}
+.green-button {
+  background-color: #2ab090;
+  color: #fff;
+}
+.green-button:hover {
+  background-color: #1f7a6b;
+  color: #fff;
+}
+.testimonials {
+  background-color: #080808;
+}
+.testimonial-card {
+  border: 1px solid #2a2a2a;
+  padding: 2rem;
+  border-radius: 8px;
+  height: 100%;
+  transition: border-color 0.3s ease;
+}
+.testimonial-card:hover {
+  border-color: #4a4a4a;
+}
+.quote-icon {
+  font-size: 3rem;
+  color: #9c9c9c;
+  line-height: 1;
+}
+.testimonial-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.recent-work {
+  background-color: #f5f5f5;
+}
+.work-card {
+  height: 100%;
+}
+.work-image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+.get-in-touch .form-control {
+  background-color: #fff;
+  border: none;
+  color: #000;
+}
+.get-in-touch .form-control::placeholder {
+  color: #9c9c9c;
+}
+.get-in-touch .form-control:focus {
+  background-color: #fff;
+  border-color: #6b9f00;
+  box-shadow: 0 0 0 0.25rem rgba(107, 159, 0, 0.25);
+}
+.get-in-touch .form-label {
+  font-weight: 600;
+}
+.footer-section {
+  background-color: #1b1b1b;
+}
+.footer-section p {
+  color: #9c9c9c;
+  font-size: 0.95rem;
+}
